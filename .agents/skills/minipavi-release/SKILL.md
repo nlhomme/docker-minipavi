@@ -29,6 +29,7 @@ Do them in order. Run one command at a time and read its output before the next 
 
 3. Run `python3 SKILL/review.py checks`. It takes several minutes: wait for it, with no timeout.
    - A FAIL is a result, not a task: read the end of its log with `tail -n 30`, report it, fix nothing.
+   - NOT RUN means the image did not build: that check proves nothing, say so.
 
 4. Run `python3 SKILL/review.py report`. It prints the facts, the checks and all your notes.
 
@@ -67,7 +68,7 @@ Copy the FACT. If YES: "You must look at the showcase on staging, no automated t
 New settings that would need a variable, and the results of test.sh.
 
 ## Checks
-Copy every PASS and FAIL line.
+Copy every PASS, FAIL and NOT RUN line.
 
 ## Not verified
 Always: how the screens look, a real websocket connection, WebMedia playback, a real phone call.
@@ -80,6 +81,7 @@ Which features do you want? For the latest release only: may I record NEW as rev
 ## After the report
 
 - The owner agrees to record it: run `python3 SKILL/review.py done`. Never run it before.
+  It refuses if a part is not noted, if the checks have not run, or if NEW is not newer: tell the owner what it prints.
 - The owner picks features: propose a plan and wait for approval. A feature is done when it is in the
   engine, `showcase.yaml`, `documentation/` and the tests, in both sites, on a branch, and the owner
   has seen it on staging.
