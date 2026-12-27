@@ -23,6 +23,7 @@ Chaque article suit le même plan : le rôle de l'image, comment la construire e
 
 - [20 - Vérifier](20-verifier.md) : le script `test.sh`
 - [21 - Dépannage](21-depannage.md) : un conteneur qui ne démarre pas, les messages des logs
+- [22 - Revue d'une release](22-revue-release.md) : faire relire une nouvelle release de MiniPavi par un modèle local
 
 ## Lancer et héberger
 

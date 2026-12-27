@@ -48,6 +48,7 @@ Un dossier par image, portant le nom technique de l'image (celui de MiniPavi, ut
 | `commun/` | Les scripts de démarrage partagés par plusieurs images |
 | `docker-compose.yml`, `.env.example` | Les cinq images lancées ensemble, et le modèle de leurs réglages |
 | `test.sh` | La vérification des images |
+| `.agents/skills/minipavi-release/` | La revue d'une nouvelle release de MiniPavi par un modèle local : voir [documentation/22-revue-release.md](documentation/22-revue-release.md) |
 | `documentation/` | La documentation |
 
 ## ⚠️ La version de MiniPavi n'est pas figée
